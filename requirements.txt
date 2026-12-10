@@ -1,0 +1,14 @@
+streamlit
+tensorflow
+transformers
+torch
+numpy
+pandas
+scikit-learn
+nltk
+emoji
+contractions
+# extras used by the training notebook
+accelerate
+matplotlib
+seaborn
